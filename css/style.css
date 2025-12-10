@@ -45,7 +45,7 @@ p {
 }
 
 .nav-link:hover {
-  color: #ddd;
+ color: #ff4655;
 }
 
 .socialPart a {
@@ -54,6 +54,9 @@ p {
   font-family: "Oswald", sans-serif;
   font-size: 16px;
   font-weight: 400;
+}
+.socialPart a:hover{
+  color: green;
 }
 
 .socialPart a i {
